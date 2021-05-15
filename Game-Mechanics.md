@@ -66,9 +66,5 @@ Holiday alts or something.
 ## Proposing New Characters
 Players can propose new characters to be added into the game. Once a character is proposed other players can vote to accept or reject them. Players can also vote on what they think the rarity should be. A majority rule will be used 
 
-
-
-# END
-
-Wishlist?
-holiday alts
+## Wishlists
+Players can set characters to be on their wishlist. When players pull characters on others' wishlists, they can see who wants them. Players can also opt to get notified when a character on their wishlist is pulled.
