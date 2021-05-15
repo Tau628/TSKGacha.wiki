@@ -18,27 +18,29 @@ Each player starts with a max roster size of zero (0). Players can spend Koins t
 | 1         | 0         |
 | 2         | 15        |
 | 3         | 20        |
-| 4         | ?         |
-| 5         | ?         |
-| 6         | ?         |
-| 7         | ?         |
-| 8         | ?         |
-| 9         | ?         |
-| 10        | ?         |
+| 4         | 30        |
+| 5         | 50        |
+| 6         | 75        |
+| 7         | 100       |
+| 8         | 125       |
+| 9         | 150       |
+| 10        | 200       |
+
 
 ## Daily Koins
 Players can log in each day to receive Koins.
 
 ## Weekly Top Players
-The game automatically tracks various stats for each player. These stats are visible and public. Players are awarded Kremkoins and Premium Koins based on these stats.
+The game automatically tracks various stats for each player. These stats are visible and public. Every week players are awarded Kremkoins and Premium Koins based on these stats.
+
 | Metric                   | 1st Place Koins | 2nd Place Koins | 3rd Place Koins |
 | ------------------------ | :-------------: | :-------------: | :-------------: |
-| The number of pulls      | ?               | ?               | ?               |
-| Best luck on pulls       | ?               | ?               | ?               |
-| Worst luck on pulls      | ?               | ?               | ?               |
-| Most number of trades    | ?               | ?               | ?               |
-| Most accepted characters | ?               | ?               | ?               |
-| Most accepted art        | ?               | ?               | ?               |
+| Best luck on pulls       | 15PK            | N/A             | N/A             |
+| Worst luck on pulls      | 30PK            | 15PK            | 10PK            |
+| Most number of trades    | 25PK            | 10PK            | 5PK             |
+| Most accepted characters | 25PK            | 10PK            | 5PK             |
+| Most accepted art        | 25PK            | 10PK            | 5PK             |
+| Voted best team          | 50PK            | 25PK            | 10PK            |
 
 # Trading
 Players can trade characters and Koins with other players. Players can offer trades to other players. They can offer a number of their characters in exchange for a number of the other player's characters. Koins can be offered on either side of the trade.
@@ -50,12 +52,15 @@ The character catalogue is intended to be a large roster spanning many series th
 The rarity of a character is generally a measure of how valuable or sought after they are. The rarities range from 1-star to 5-start. The base rates and the names for each rarity are shown below.
 
 | Star Rating | Rarity Name | Base Rate |
-| --- | --- | --- |
-| 1 | | 30% |
-| 2 | | 25% |
-| 3 | | 22% |
-| 4 | | 16% |
-| 5 | | 7% |
+| ----------- | ----------- | --- |
+| 1           |             | 30% |
+| 2           |             | 25% |
+| 3           |             | 22% |
+| 4           |             | 16% |
+| 5           |             | 7% |
+| 5 Focus     |             | 7% |
+
+When there are no characters in focus, the 5 star rate is 
 
 
 
