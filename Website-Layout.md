@@ -4,4 +4,6 @@
 * Pulls
 * Trades
 * Character Proposals
-* 
+* Stats and top players
+* Catalogue
+* Character page
