@@ -58,8 +58,8 @@ The character catalogue is intended to be a large roster spanning many series th
 There should be a wide variety of characters in the game, but there also should be limitations on what characters can and cannot get in. Currently, the criteria is that they must be animated or drawn in some capacity. This could include characters from tv, movies, games, or comics. Aang, Mario, or Spiderman are all examples of characters that are fair game. Characters like Walter White who only appear in live action are not allowed. The strictness of this criteria is open for discussion. Should Homelander who is predominantly a live action character with comic book origins be allowed? Should Arthur Morgan who is technically animated but is rendered realistically be allowed?
 
 ### Seasons
-The criteria above only applies to the current version of the game. In the future we may decide to reset the game. If that happens, it is likely that we will decide to start with a new catalogue of characters with a different set of criteria.
-
+The criteria above only applies to the current version of the game. In the future we may decide to reset the game. If that happens, it is likely that we will decide to start with a new catalogue of characters with a different set of criteria. Note that resetting seasons is not necessarily planned. It may be something that occurs if the game becomes stale. To justify a season reset, there must be some changes to the game. This could be some new game-altering feature or simply a different catalogue of characters. For example, maybe we decide in the next season to pull for characters inspired by group inside jokes rather than existing franchise characters.
+ 
 ### Alternative Characters
 Holiday alts or something.
 
