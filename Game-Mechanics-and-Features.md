@@ -54,14 +54,29 @@ Players can trade characters and Koins with other players. Players can offer tra
 # Characters
 The character catalogue is intended to be a large roster spanning many series that is representative of the playerbase's interests. The game will start with an initial catalogue of characters, but players can propose new character to be added into the game.
 
-## Criteria for Characters and Rarity
+## Rarity
+The rarity of a character is generally a measure of how valuable or sought after they are. The rarities range from 1-star to 5-start. The base rates and the names for each rarity are shown below.
+
+| Star Rating | Rarity Name | Base Rate |
+| --- | --- | --- |
+| 1 | | 30% |
+| 2 | | 25% |
+| 3 | | 22% |
+| 4 | | 16% |
+| 5 | | 7% |
+
+
+
+Players will vote for the rarity they think is appropriate, but there are some guidelines. Players should consider 
+
+## Criteria for Characters
 There should be a wide variety of characters in the game, but there also should be limitations on what characters can and cannot get in. Currently, the criteria is that they must be animated or drawn in some capacity. This could include characters from tv, movies, games, or comics. Aang, Mario, or Spiderman are all examples of characters that are fair game. Characters like Walter White who only appear in live action are not allowed. The strictness of this criteria is open for discussion. Should Homelander who is predominantly a live action character with comic book origins be allowed? Should Arthur Morgan who is technically animated but is rendered realistically be allowed?
 
-### Seasons
+## Seasons
 The criteria above only applies to the current version of the game. In the future we may decide to reset the game. If that happens, it is likely that we will decide to start with a new catalogue of characters with a different set of criteria. Note that resetting seasons is not necessarily planned. It may be something that occurs if the game becomes stale. To justify a season reset, there must be some changes to the game. This could be some new game-altering feature or simply a different catalogue of characters. For example, maybe we decide in the next season to pull for characters inspired by group inside jokes rather than existing franchise characters.
  
-### Alternative Characters
-Holiday alts or something.
+## Alternative Characters
+Alternative holiday versions of characters are planned to be added to the game at the art team's discretion. These characters may be suggested by other players but will ultimately be decided by the art team. These characters will appear on special banners for a limited time.
 
 ## Proposing New Characters
 Players can propose new characters to be added into the game. Once a character is proposed other players can vote to accept or reject them. Players can also vote on what they think the rarity should be. A majority rule will be used 
