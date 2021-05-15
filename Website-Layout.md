@@ -7,3 +7,4 @@
 * Stats and top players
 * Catalogue
 * Character page
+* User wishlist
