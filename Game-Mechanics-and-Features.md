@@ -1,8 +1,8 @@
 # Overview
 This wiki page describes the game mechanics for the TSK Gotcha game. This game is a completely free-to-play, community driven, gotcha-like. The main goal of the game is to assemble a team of characters to your liking. The game features a large, ever-expanding catalogue of characters.
 
-# Currency Usage
-There are two types of currency used in the game: Kremkoins and Premium Koins. There are many ways for players to obtain and spend Koins. Each player starts with 50 Kremkoins.
+# Uses of Koins
+There are two types of currency used in the game: Kremkoins and Premium Koins, collectively referred to as Koins. There are many ways for players to obtain and spend Koins. Each player starts with 50 Kremkoins.
 
 ## Pulling characters
 A player can spend five (5) Koins to pull for a new character. If the player has empty slots in their roster, pulling a new character will add the character to their roster. If a player does not have empty slots, then after the new character is pulled, the player has the option to replace one of their existing characters or discard the new character. This decision can be made after the character is revealed.
