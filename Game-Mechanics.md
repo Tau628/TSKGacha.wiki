@@ -10,19 +10,65 @@ Catalogue
 Propose
 
 # Currency Usage
-There are many ways for players to obtain and spend Koins.
+There are two types of currency used in the game: Kremkoins and Premium Koins. There are many ways for players to obtain and spend Koins. Each player starts with 50 Kremkoins.
 
 ## Pulling characters
-A player can spend a Koin to pull for a new character.
-
-## Expanding Roster
-A player can spend Koins to expand the number of characters on their roster.
+A player can spend five (5) Koins to pull for a new character. If the player has empty slots in their roster, pulling a new character will add the character to their roster. If a player does not have empty slots, then after the new character is pulled, the player has the option to replace one of their existing characters or discard the new character. This decision can be made after the character is revealed.
 
 ### Banners
+Periodically there will be special banners that have increased rates for certain characters. Pulling on these banners cost Premium Koins.
+
+## Expanding Roster
+Each player starts with a max roster size of zero (0). Players can spend Koins to expand the number of characters on their roster. The upgrades come at an increased cost of Kremkoins
+
+| Expansion | Kremkoins |
+| --------- | --------- |
+| 1         | 0         |
+| 2         | 15        |
+| 3         | 20        |
+| 4         | ?         |
+| 5         | ?         |
+| 6         | ?         |
+| 7         | ?         |
+| 8         | ?         |
+| 9         | ?         |
+| 10        | ?         |
 
 ## Daily Koins
 Players can log in each day to receive Koins.
 
 ## Weekly Top Players
-The game tracks stats such as the number of pulls, the luck of pulls
+The game automatically tracks various stats for each player. These stats are visible and public. Players are awarded Kremkoins and Premium Koins based on these stats.
+| Metric                   | 1st Place Koins | 2nd Place Koins | 3rd Place Koins |
+| ------------------------ | :-------------: | :-------------: | :-------------: |
+| The number of pulls      | ?               | ?               | ?               |
+| Best luck on pulls       | ?               | ?               | ?               |
+| Worst luck on pulls      | ?               | ?               | ?               |
+| Most number of trades    | ?               | ?               | ?               |
+| Most accepted characters | ?               | ?               | ?               |
+| Most accepted art        | ?               | ?               | ?               |
 
+# Trading
+Players can trade characters and Koins with other players. Players can offer trades to other players. They can offer a number of their characters in exchange for a number of the other player's characters. Koins can be offered on either side of the trade.
+
+# Characters
+The character catalogue is intended to be a large roster spanning many series that is representative of the playerbase's interests. The game will start with an initial catalogue of characters, but players can propose new character to be added into the game.
+
+## Criteria for Characters and Rarity
+There should be a wide variety of characters in the game, but there also should be limitations on what characters can and cannot get in. Currently, the criteria is that they must be animated or drawn in some capacity. This could include characters from tv, movies, games, or comics. Aang, Mario, or Spiderman are all examples of characters that are fair game. Characters like Walter White who only appear in live action are not allowed. The strictness of this criteria is open for discussion. Should Homelander who is predominantly a live action character with comic book origins be allowed? Should Arthur Morgan who is technically animated but is rendered realistically be allowed?
+
+### Seasons
+The criteria above only applies to the current version of the game. In the future we may decide to reset the game. If that happens, it is likely that we will decide to start with a new catalogue of characters with a different set of criteria.
+
+### Alternative Characters
+Holiday alts or something.
+
+## Proposing New Characters
+Players can propose new characters to be added into the game. Once a character is proposed other players can vote to accept or reject them. Players can also vote on what they think the rarity should be. A majority rule will be used 
+
+
+
+# END
+
+Wishlist?
+holiday alts
