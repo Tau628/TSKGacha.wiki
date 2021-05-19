@@ -76,7 +76,11 @@ The criteria above only applies to the current version of the game. In the futur
 Alternative holiday versions of characters are planned to be added to the game at the art team's discretion. These characters may be suggested by other players but will ultimately be decided by the art team. These characters will appear on special banners for a limited time.
 
 ## Proposing New Characters
-Players can propose new characters to be added into the game. Once a character is proposed other players can vote to accept or reject them. Players can also vote on what they think the rarity should be. A majority rule will be used 
+Players can propose new characters to be added into the game. Once a character is proposed other players can vote to accept or reject them. Players can also vote on what they think the rarity should be.
+
+Once a character is proposed, the character will be voted on within the span of a week. A character gets accepted if at least half of the votes are approving. The rarity of an approved character is determined by a rounded average of the rarity votes. Players that voted to approve that character have their rarity votes weighted higher.
+
+Players are rewarded for proposing an accepted character. They will receive 5 Kremkoins and 1 Premium Koin. Players are also rewarded for
 
 ## Wishlists
 Players can set characters to be on their wishlist. When players pull characters on others' wishlists, they can see who wants them. Players can also opt to get notified when a character on their wishlist is pulled.
