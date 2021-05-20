@@ -39,7 +39,6 @@ The game automatically tracks various stats for each player. These stats are vis
 | Worst luck on pulls      | 30PK            | 15PK            | 10PK            |
 | Most number of trades    | 25PK            | 10PK            | 5PK             |
 | Most accepted characters | 25PK            | 10PK            | 5PK             |
-| Most accepted art        | 25PK            | 10PK            | 5PK             |
 | Voted best team          | 50PK            | 25PK            | 10PK            |
 
 # Trading
@@ -58,7 +57,6 @@ The rarity of a character is generally a measure of how valuable or sought after
 | 3           |             | 22% |
 | 4           |             | 16% |
 | 5           |             | 7% |
-| 5 Focus     |             | 7% |
 
 When there are no characters in focus, the 5 star rate is 
 
