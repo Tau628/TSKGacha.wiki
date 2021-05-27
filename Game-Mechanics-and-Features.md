@@ -82,3 +82,6 @@ Players are rewarded for proposing an accepted character. They will receive 5 Kr
 
 ## Wishlists
 Players can set characters to be on their wishlist. When players pull characters on others' wishlists, they can see who wants them. Players can also opt to get notified when a character on their wishlist is pulled.
+
+# Art
+Miles said he uses an aspect ratio of 1080:1920
