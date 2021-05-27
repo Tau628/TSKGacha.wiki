@@ -1,7 +1,7 @@
 * ~~Sign in page~~
 * ~~Home page~~
 * ~~User page~~
-* Pulls
+* ~~Pulls~~
 * ~~Trades~~
 * ~~Character Proposals~~
 * Stats and top players
