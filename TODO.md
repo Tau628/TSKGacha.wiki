@@ -10,5 +10,6 @@
   * Allow artists to easily crop art
 
 ## Artists
+* KEEP PUMPING ART
 * Banners
 * Fix 5 star border
