@@ -1,6 +1,7 @@
 ## Ironing out mechanics
 * How does voting work?
 * Specifics of economy
+* Specifics of weekly stats
 
 ## Harrison
 * Wishlist
