@@ -12,9 +12,11 @@
 * Fix dynamic dropdown on Trades page
 * Create admin page
   * Allow artists to easily crop art
+* PWA
+* Notifications?
 
 ## Artists
-* KEEP PUMPING ART
+* KEEP PUMPING OUT ART
 * Banners
   * Plan out a few banners
   * Plan holiday characters?
