@@ -12,4 +12,6 @@
 ## Artists
 * KEEP PUMPING ART
 * Banners
+  * Plan out a few banners
+  * Plan holiday characters?
 * Fix 5 star border
