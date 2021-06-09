@@ -16,7 +16,7 @@
 * Notifications?
 
 ## Artists
-* KEEP PUMPING OUT ART
+* KEEP PUMPING OUT ART!!!
 * Banners
   * Plan out a few banners
   * Plan holiday characters?
