@@ -4,6 +4,7 @@
 * Specifics of weekly stats
 
 ## Harrison
+* Make code more readable
 * Wishlist
 * Weekly stats
 
