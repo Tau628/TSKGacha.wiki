@@ -1,6 +1,6 @@
 ## Ironing out mechanics
 * How does voting work?
-* What's the economy?
+* Specifics of economy
 
 ## Harrison
 * Wishlist
