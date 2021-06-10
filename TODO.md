@@ -22,6 +22,7 @@
 * Make text on characters scale dynamically
 * Display time in correct timezone
 * Allow users to change order and prominence of characters
+* Favicon
 
 
 ## Artists
