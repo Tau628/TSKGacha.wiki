@@ -18,6 +18,11 @@
 * PWA
 * Notifications?
 
+## Any coders
+* Make text on characters scale dynamically
+* Display time in correct timezone
+
+
 ## Artists
 * KEEP PUMPING OUT ART!!!
 * Banners
