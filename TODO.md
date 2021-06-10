@@ -7,7 +7,6 @@
 * Make code more readable
 * Wishlist
 * Weekly stats
-* NSFW tags
 
 ## Will
 * Make everything look nice
