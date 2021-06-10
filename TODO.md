@@ -31,3 +31,4 @@
   * Plan out a few banners
   * Plan holiday characters?
 * Miles: Fix 5 star border
+* NSFW disabled placeholder
