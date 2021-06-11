@@ -4,8 +4,7 @@
 * Specifics of weekly stats
 
 ## Harrison
-* Make code more readable
-* Wishlist
+* Character prominence
 * Weekly stats
 
 ## Will
